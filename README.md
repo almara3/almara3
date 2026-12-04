@@ -4,7 +4,7 @@ Finishing a doctorate at TU Berlin (Rappsilber lab) on crosslinking mass
 spectrometry — analysis methods for the data, and integrative structural
 models built from it.
 
-Most of what I build lives in lab repositories that are not public. What is
+Most of what I build lives in lab repositories that are not public (yet). What is
 here are side projects: things I wanted to understand by building them.
 
 - [**fechy-cropy-emy**](https://github.com/almara3/fechy-cropy-emy) — a finetuning
