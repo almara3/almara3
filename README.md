@@ -7,12 +7,15 @@ models built from it.
 Most of what I build lives in lab repositories that are not public. What is
 here are side projects: things I wanted to understand by building them.
 
-- **fechy-cropy-emy** — a finetuning pipeline for OpenFold. Runs end to
-  end; the results are not yet evaluated.
-- **pdb2pqr** — contribution to electrostatic analysis of large cif files.
-- **gesty** — a small MLP from scratch.
-- **simplestdb** — getting hands on C++ with a simple data storage application.
-- **esvigy** — a browser-based file viewer for large vector images.
+- [**fechy-cropy-emy**](https://github.com/almara3/fechy-cropy-emy) — a finetuning
+  pipeline for OpenFold. Runs end to end; the results are not yet evaluated.
+- [**pdb2pqr**](https://github.com/Electrostatics/pdb2pqr) — contribution to
+  electrostatic analysis of large cif files.
+- [**gesty**](https://github.com/almara3/gesty) — a small MLP from scratch.
+- [**simplestdb**](https://github.com/almara3/simplestdb) — getting hands on C++
+  with a simple data storage application.
+- [**esvigy**](https://github.com/almara3/esvigy) — a browser-based file viewer
+  for large vector images.
 
 ORCID: [0000-0001-5598-878X](https://orcid.org/0000-0001-5598-878X)
 
